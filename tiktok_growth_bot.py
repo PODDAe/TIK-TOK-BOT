@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 TikTok Growth Bot - Complete Automation Script
-Author: AI Assistant
+Author: ALPHA X TEAM
 Description: Comprehensive TikTok growth automation with multiple strategies
 """
 
@@ -455,9 +455,9 @@ def main():
     print("=" * 50)
     
     # Configuration
-    USERNAME = "your_tiktok_username"  # Replace with your username
-    PASSWORD = "your_tiktok_password"  # Replace with your password
-    HEADLESS = False  # Set to True to run in background
+    USERNAME = "dnethmira9@gmail.com"  # Replace with your username
+    PASSWORD = "DULINA2011@##"  # Replace with your password
+    HEADLESS = True  # Set to True to run in background
     
     # Initialize manager
     manager = TikTokGrowthManager(USERNAME, PASSWORD, HEADLESS)
